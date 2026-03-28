@@ -1,0 +1,11 @@
+{
+  "producto_1": {
+    "name": "Key Básica",
+    "price_usd": "5.00",
+    "stock": [
+      "KEY-AAA-111",
+      "KEY-BBB-222",
+      "KEY-CCC-333"
+    ]
+  }
+}
